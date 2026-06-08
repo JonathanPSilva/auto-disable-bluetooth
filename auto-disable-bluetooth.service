@@ -1,0 +1,11 @@
+[Unit]
+Description=Automatically disable Bluetooth if no devices are connected
+After=bluetooth.target
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/auto-disable-bluetooth.sh
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
